@@ -1,0 +1,6 @@
+{
+  "name": "Mutual Fund Tracker",
+  "description": "A comprehensive investment portfolio management app for Mutual Funds, NPS, and FD with real-time tracking and Google Sheets backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
