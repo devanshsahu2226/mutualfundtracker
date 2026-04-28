@@ -1,8 +1,86 @@
+# === Dependencies ===
 node_modules/
+.pnp/
+.pnp.js
+.yarn/install-state.gz
+
+# === Build Outputs ===
 build/
 dist/
-coverage/
-.DS_Store
-*.log
+out/
+.next/
+.nuxt/
+
+# === TypeScript ===
+*.tsbuildinfo
+*.js
+*.jsx
+*.d.ts.map
+*.js.map
+*.jsx.map
+
+# === Environment Variables ===
 .env*
 !.env.example
+!.env.test
+
+# === Logs & Debug ===
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# === Testing ===
+coverage/
+.nyc_output/
+.junit.xml
+*.lcov
+
+# === IDE & Editor ===
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+*.sublime-*
+
+# === OS Files ===
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# === Package Managers ===
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+# ^^^ Uncomment if you want to ignore lock files (not recommended for teams)
+
+# === Linting & Formatting ===
+.eslintcache
+.prettierignore
+.prettierrc.*
+
+# === Vite/Webpack Specific ===
+.vite/
+*.hot-update.json
+.husky/
+
+# === Storybook (if used) ===
+.storybook-out/
+
+# === Local Development ===
+*.local
+*.dev
+*.local.js
+*.dev.js
+
+# === Misc ===
+*.bak
+*.tmp
+*.temp
+*.cache

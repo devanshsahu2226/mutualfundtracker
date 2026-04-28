@@ -65,3 +65,56 @@
   }
 }
 
+/* ========== LAYOUT FIX (IMPORTANT) ========== */
+
+/* Full height fix */
+html, body, #root {
+height: 100%;
+}
+
+/* Prevent unwanted scroll on body */
+body {
+overflow: hidden;
+}
+
+/* App main container */
+.app-container {
+display: flex;
+flex-direction: column;
+height: 100vh;
+}
+
+/* Fixed header */
+header {
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 60px;
+z-index: 1000;
+}
+
+/* Fixed footer */
+footer {
+position: fixed;
+bottom: 0;
+left: 0;
+width: 100%;
+height: 60px;
+z-index: 1000;
+}
+
+/* Scroll only content */
+main {
+margin-top: 60px;
+margin-bottom: 60px;
+height: calc(100vh - 120px);
+overflow-y: auto;
+-webkit-overflow-scrolling: touch;
+}
+
+/* Prevent zoom & layout shift on mobile */
+
+* {
+  touch-action: manipulation;
+  }
